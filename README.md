@@ -8,7 +8,7 @@ Optimiseur Windows pour les joueurs : analyse complète du PC, réglages sûrs e
 
 - Windows 11 ou Windows 10 22H2, 64 bits
 - Aucun prérequis : tout est inclus dans l'installateur
-- La version gratuite analyse ton PC sans rien modifier ; OptimPC Pro s'achète sur la boutique : https://optimpc-2.myshopify.com
+- La version gratuite analyse ton PC sans rien modifier ; OptimPC Pro s'achète sur la boutique : https://optimpc.com
 
 ### « Windows a protégé votre ordinateur » ?
 
